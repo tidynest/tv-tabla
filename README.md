@@ -11,10 +11,10 @@ TV-Tabla fetches programme schedules from [tv24.se](https://tv24.se), caches the
 
 - **Now view** — horizontal timeline grid with a live "now" marker, channels as rows, programmes as time-proportional blocks
 - **Favourites** — star any programme by title and see all upcoming airings across channels and days
-- **Week planner** — browse schedules up to 5 weeks ahead, day-by-day per channel
-- **Offline-first** — cached data displays instantly; background refresh keeps it current
+- **Week view** — browse today and the six days after it, day-by-day per channel
+- **Offline-first** — cached data displays instantly; a refresh runs at every launch, and a banner shows when the data is more than six hours old
 - **Multilingual** — Swedish (default), English, and Portuguese
-- **Channel management** — toggle channel visibility and reorder to your preference
+- **Channel management** — hide the channels you never watch
 - **Privacy-respecting** — no accounts, no tracking, all data stays on your machine
 
 ## Tech Stack
